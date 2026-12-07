@@ -148,3 +148,6 @@ jspm_packages/
 ehthumbs.db
 Thumbs.db
 __pycache__/
+
+# Local data snapshots (e.g. Supabase dumps). Contain student data; backed up to restic, never git.
+backups/
